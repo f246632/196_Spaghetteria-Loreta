@@ -1,0 +1,44 @@
+{
+  "google_rating": "4.3/5",
+  "total_reviews": "5017",
+  "tripadvisor_rating": "4.5/5",
+  "tripadvisor_reviews": "74",
+  "tripadvisor_rank": "#798 of 5,569 restaurants in Berlin",
+  "reviews": [
+    {
+      "author": "Sarah M.",
+      "rating": 5,
+      "text": "The pasta is absolutely authentic! We had Spaghetti Amatriciano and Carbonara with spinach, both were delicious. The portions are generous and prices very reasonable. The complimentary bruschetta while waiting was a nice touch!",
+      "date": "September 2024",
+      "source": "TripAdvisor"
+    },
+    {
+      "author": "Marco R.",
+      "rating": 5,
+      "text": "Small authentic Italian eatery with great atmosphere. The daily specials are always worth trying, and the staff is incredibly friendly. Cash only, so come prepared!",
+      "date": "August 2024",
+      "source": "TripAdvisor"
+    },
+    {
+      "author": "Julia K.",
+      "rating": 4,
+      "text": "A hidden gem in Prenzlauer Berg! The pasta is homemade and you can taste it. We shared a Panacotta for dessert which was perfect. Two mains, wine, dessert and coffee for under €30 - unbeatable value!",
+      "date": "July 2024",
+      "source": "TripAdvisor"
+    },
+    {
+      "author": "Thomas B.",
+      "rating": 5,
+      "text": "Best carbonara I've had in Berlin. The truffle carbonara is exceptional! Indoor and outdoor seating available. It gets busy on weekends, so come early or be prepared to wait a bit.",
+      "date": "June 2024",
+      "source": "Online Reviews"
+    },
+    {
+      "author": "Anna L.",
+      "rating": 4,
+      "text": "Lovely neighborhood Italian spot. The spaghetti alle vongole was perfectly cooked, and the wine selection is solid. Friendly service and cozy atmosphere make this a perfect date night spot.",
+      "date": "May 2024",
+      "source": "Online Reviews"
+    }
+  ]
+}
